@@ -81,14 +81,14 @@ Type 3 fonts have no font program to embed or reference. Instead, they specify P
 
 `/Subtype = /Type0`.
 
-Type 0 fonts are also called "composite fonts" in the spec. They have a "subfont" that's stored in the `/DescendantFonts` entry of the main font dicitonary.<a name="reference4"></a>[\[4\]](#footnote4) Type 0 fonts can contain two types of embedded subfonts:
+Type 0 fonts are also called "composite fonts" in the spec. They have a "subfont" that's stored in the `/DescendantFonts` entry of the main font dicitonary.<a name="reference4"></a>[\[4\]](#footnote4) Type 0 fonts can contain two types of embedded subfonts, distinguished by the value of their `/SubType` entry:
 
-* _Type 0 subfont_: Must appear under `FontFile3`. If the stream has subtype `/CIDFontType0C`, the
-  font is in Compact Font Format. Otherwise, the stream must have subtype `/OpenType`, and the font program
-  will be in OpenType form.
+* _Type 0 subfont_: `/Subtype = /CIDFontType0`. Must appear under `FontFile3`. If the stream has subtype 
+  `/CIDFontType0C`, the font is in Compact Font Format. Otherwise, the stream must have subtype `/OpenType`, and 
+  the font program will be in OpenType form.
 
-* _Type 2 subfont_: Can appear under `FontFile3` in OpenType form if the stream has subtype `/OpenType`.
-  Otherwise, it must appear under `FontFile2` and will be in TrueType format.
+* _Type 2 subfont_: `/Subtype = /CIDFontType2`.Can appear under `FontFile3` in OpenType form if the stream has 
+  subtype `/OpenType`. Otherwise, it must appear under `FontFile2` and will be in TrueType format.
 
 ## Footnotes
 
