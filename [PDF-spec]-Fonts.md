@@ -87,7 +87,7 @@ Type 0 fonts are also called "composite fonts" in the spec. They have a "subfont
   font is in Compact Font Format. Otherwise, the stream must have subtype `/OpenType`, and the font program
   will be in OpenType form.
 
-* _Type 2 subfont_: Can appear under `FontFile3` in OpenType form if the stream has subtype `/OpenType'.
+* _Type 2 subfont_: Can appear under `FontFile3` in OpenType form if the stream has subtype `/OpenType`.
   Otherwise, it must appear under `FontFile2` and will be in TrueType format.
 
 ## Footnotes
