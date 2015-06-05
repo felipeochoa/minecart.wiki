@@ -36,7 +36,7 @@ PDF allows documents to use a variety of font formats, which can be embedded wit
 
 ### Type 1
 
-`/Subtype = /Type1`. Type 1 fonts fall into two categories, distinguished by their `/BaseName` key.
+`/Subtype = /Type1`. Type 1 fonts fall into two categories, distinguished by their `/BaseFont` key.
 
 * _The 14 standard fonts_: There are 14 fonts (`Times` roman, bold, italic, and bold/italic; `Helvetica`
   plain, bold, oblique, and bold/oblique; `Courier` plain, bold, oblique, and bold/oblique; `Symbol` and
@@ -47,7 +47,7 @@ PDF allows documents to use a variety of font formats, which can be embedded wit
   (/felipeochoa/minecart/issues/7)). `ZapfDingbats` I think can be incorporated by buying the [ITC Zapf 
   Dingbats® Std Medium](https://store1.adobe.com/cfusion/store/html/index.cfm?event=displayFont&code=ZADQ10006000), but I'm not sure the license would allow me to distribute it.
 
-* _Everything else_: The `/BaseName` key is in theory the font's
+* _Everything else_: The `/BaseFont` key is in theory the font's
   family name that can be used as the argument to the `Font(family=XXX)` call in `tkinter`.
   <a name="reference2"></a>[\[2\]](#footnote2) If the font program is embedded, it is a stream referenced
   from the _font descriptor_ subdictionary (`font['/FontDescriptor']`) in one of the following places:
@@ -68,7 +68,7 @@ PDF allows documents to use a variety of font formats, which can be embedded wit
 
 `/Subtype = /TrueType`. 
 
-TrueType fonts must also have a `/BaseName` key, whose value _may_ be used to look up the font in the central 
+TrueType fonts must also have a `/BaseFont` key, whose value _may_ be used to look up the font in the central 
 repository. In some (rare ?) cases <a name="reference3"></a>[\[3\]](#footnote3), the name may be mangled and thus not usable. The entire font program can be embedded under the `/FontFile2` key of the `/FontDescriptor` subdictionary. It can also appear under the `/FontFile3` key as an OpenType font program if the stream has subtype `/OpenType`.
 
 ### Type 3
