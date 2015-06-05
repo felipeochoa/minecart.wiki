@@ -36,4 +36,3 @@ More to come soon...
 
 1. <a name="footnote1"></a>Strictly speaking, it's not sufficient, since Type 2 CIDFonts
    also have '/Type' set to '/Font', but aren't actually `PDFFont` instances. _([back](#reference1))_
-2. <a name="footnote2"></a>asdf
